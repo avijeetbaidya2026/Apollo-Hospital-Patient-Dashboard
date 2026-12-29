@@ -1,4 +1,8 @@
 # Apollo Hospital Patient Dashboard
+![Dashboard](Dashboard%20Picture1.png)
+![Dashboard](Dashboard%20Picture2.png)
+![Dashboard](Dashboard%20Picture3.png)
+![Dashboard](Dashboard%20Picture4.png)
 
 An interactive Excel dashboard analyzing patient data to understand billing, admission types, test results, and length of stay.
 
